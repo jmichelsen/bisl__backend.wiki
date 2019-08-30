@@ -1,0 +1,1 @@
+This Wiki contains information on the Bisl project and on the Python Mentorship as well. Things that will be covered here include; Docker guidance, general CI/CD information, design docs related to bisl, heroku basics, and general best practices for python and django.
